@@ -1,0 +1,2 @@
+Endpoint,Visit,Analysis_Population,Analysis_Flag,Test,F_Statistic,P_Value,Significance_Level
+ADAS-Cog Total Score,Week 24,EFFFL = Y,ANL01FL = Y,One-Way ANOVA,0.7940828096776594,0.45322548062039064,0.05

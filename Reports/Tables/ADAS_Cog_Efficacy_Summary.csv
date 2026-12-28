@@ -1,0 +1,13 @@
+TRTP,AVISIT,Subjects,Mean_Score,Mean_Change,SD_Change
+Placebo,Baseline,79,24.12,,
+Placebo,Week 16,79,26.18,2.0,5.76
+Placebo,Week 24,79,26.67,2.54,5.8
+Placebo,Week 8,79,25.31,0.87,4.78
+Xanomeline High Dose,Baseline,74,21.3,,
+Xanomeline High Dose,Week 16,74,22.49,1.19,4.33
+Xanomeline High Dose,Week 24,74,22.73,1.5,4.24
+Xanomeline High Dose,Week 8,74,21.99,1.12,3.72
+Xanomeline Low Dose,Baseline,81,24.41,,
+Xanomeline Low Dose,Week 16,81,26.02,1.61,4.1
+Xanomeline Low Dose,Week 24,81,26.18,1.91,5.58
+Xanomeline Low Dose,Week 8,81,26.19,1.87,4.02
