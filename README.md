@@ -186,16 +186,16 @@ Planned dashboard pages:
 3. Clinical Trial Efficacy Dashboard
 
 Dashboard screenshots and the Power BI report file can be added to the PowerBI folder when finalized.
-## 9.1 Power BI Dashboard Screenshots
+## Power BI Dashboard Screenshots
 
 ### Clinical Trial Overview
-![Clinical Trial Overview](PowerBI/Screenshots/Clinical_Trial_Overview.png)
+![Clinical Trial Overview](PowerBI/Clinical_Trial_Overview.png)
 
-### Clinical Trial Safety Dashboard
-![Clinical Trial Safety](PowerBI/Screenshots/Clinical_Trial_Safety.png)
+### Clinical Trial Safety
+![Clinical Trial Safety](PowerBI/Clinical_Trial_Safety.png)
 
-### Clinical Trial Efficacy Dashboard
-![Clinical Trial Efficacy](PowerBI/Screenshots/Clinical_Trial_Efficacy.png)
+### Clinical Trial Efficacy
+![Clinical Trial Efficacy](PowerBI/Clinical_Trial_Efficacy.png)
 ## 10. How to Run the Project
 
 Clone the repository:
